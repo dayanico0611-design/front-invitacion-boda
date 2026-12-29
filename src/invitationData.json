@@ -143,7 +143,7 @@
   "rsvp": {
     "overline": "Tu lugar en esta noche",
     "title": "¿Nos acompañas?",
-    "description": "Por favor, confirmanos tu asistencia a continuación:",
+    "description": "Por favor, confirmanos tu asistencia a continuación: ",
     "attendanceOptions": [
       "¡Sí, ahí estaremos!",
       "No podremos acompañarlos"
